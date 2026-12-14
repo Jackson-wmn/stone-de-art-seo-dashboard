@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:48:35.559066Z",
+  "generated_at": "2026-12-14T15:36:46.949495Z",
   "site": "https://stonedeart.com.my",
   "period_days": 90,
   "scores": {
@@ -13,115 +13,122 @@
     "images": 75
   },
   "gsc": {
-    "total_clicks": 678,
-    "total_impressions": 53536,
-    "avg_ctr": 1.27,
-    "avg_position": 12.4,
+    "total_clicks": 682,
+    "total_impressions": 56208,
+    "avg_ctr": 1.21,
+    "avg_position": 13.0,
     "top_queries": [
       {
         "query": "stone de art",
-        "clicks": 242,
-        "impressions": 868,
-        "ctr": 27.88,
-        "position": 2.3
+        "clicks": 230,
+        "impressions": 878,
+        "ctr": 26.2,
+        "position": 2.6
       },
       {
         "query": "stonedeart",
-        "clicks": 67,
-        "impressions": 165,
-        "ctr": 40.61,
+        "clicks": 71,
+        "impressions": 170,
+        "ctr": 41.76,
         "position": 1.5
       },
       {
         "query": "marble floor",
-        "clicks": 23,
-        "impressions": 1973,
-        "ctr": 1.17,
+        "clicks": 28,
+        "impressions": 2136,
+        "ctr": 1.31,
         "position": 3.6
       },
       {
         "query": "floor marble tiles",
-        "clicks": 22,
-        "impressions": 68,
-        "ctr": 32.35,
-        "position": 5.6
+        "clicks": 26,
+        "impressions": 70,
+        "ctr": 37.14,
+        "position": 5.7
       },
       {
         "query": "stone de art marble & granite sdn bhd",
         "clicks": 20,
-        "impressions": 215,
-        "ctr": 9.3,
-        "position": 8.6
+        "impressions": 251,
+        "ctr": 7.97,
+        "position": 11.3
       },
       {
         "query": "marble dining table",
         "clicks": 10,
-        "impressions": 640,
-        "ctr": 1.56,
-        "position": 9.6
+        "impressions": 622,
+        "ctr": 1.61,
+        "position": 9.8
       },
       {
         "query": "marble wall",
-        "clicks": 6,
-        "impressions": 269,
-        "ctr": 2.23,
-        "position": 12.6
+        "clicks": 8,
+        "impressions": 282,
+        "ctr": 2.84,
+        "position": 12.8
       },
       {
         "query": "marble dining table malaysia",
         "clicks": 4,
-        "impressions": 637,
-        "ctr": 0.63,
-        "position": 7.0
+        "impressions": 616,
+        "ctr": 0.65,
+        "position": 7.3
+      },
+      {
+        "query": "marble malaysia",
+        "clicks": 4,
+        "impressions": 303,
+        "ctr": 1.32,
+        "position": 10.6
       },
       {
         "query": "quartzite",
         "clicks": 4,
-        "impressions": 617,
+        "impressions": 615,
         "ctr": 0.65,
-        "position": 4.7
-      },
-      {
-        "query": "marble malaysia",
-        "clicks": 3,
-        "impressions": 281,
-        "ctr": 1.07,
-        "position": 9.9
+        "position": 5.0
       },
       {
         "query": "onyx stone",
         "clicks": 3,
-        "impressions": 636,
+        "impressions": 635,
         "ctr": 0.47,
         "position": 7.3
       },
       {
         "query": "stone art",
         "clicks": 3,
-        "impressions": 476,
-        "ctr": 0.63,
-        "position": 14.8
+        "impressions": 504,
+        "ctr": 0.6,
+        "position": 16.5
+      },
+      {
+        "query": "art stone",
+        "clicks": 2,
+        "impressions": 23,
+        "ctr": 8.7,
+        "position": 2.7
       },
       {
         "query": "granite table top",
         "clicks": 2,
-        "impressions": 604,
-        "ctr": 0.33,
-        "position": 12.9
+        "impressions": 639,
+        "ctr": 0.31,
+        "position": 13.4
       },
       {
         "query": "luxury dining table",
         "clicks": 2,
-        "impressions": 394,
-        "ctr": 0.51,
-        "position": 7.4
+        "impressions": 397,
+        "ctr": 0.5,
+        "position": 7.3
       },
       {
         "query": "marble",
         "clicks": 2,
-        "impressions": 1229,
-        "ctr": 0.16,
-        "position": 9.7
+        "impressions": 1323,
+        "ctr": 0.15,
+        "position": 9.3
       },
       {
         "query": "stone dart",
@@ -133,16 +140,9 @@
       {
         "query": "stoneart",
         "clicks": 2,
-        "impressions": 58,
-        "ctr": 3.45,
-        "position": 52.3
-      },
-      {
-        "query": "art stone",
-        "clicks": 1,
-        "impressions": 24,
-        "ctr": 4.17,
-        "position": 2.6
+        "impressions": 50,
+        "ctr": 4.0,
+        "position": 54.6
       },
       {
         "query": "best stone flooring",
@@ -152,79 +152,79 @@
         "position": 2.7
       },
       {
-        "query": "crafted stone",
+        "query": "blue natural stone slab",
         "clicks": 1,
-        "impressions": 4,
-        "ctr": 25.0,
-        "position": 9.5
+        "impressions": 1,
+        "ctr": 100,
+        "position": 3
       }
     ],
     "top_pages": [
       {
         "page": "/",
-        "clicks": 398,
-        "impressions": 11310,
-        "position": 14.1
+        "clicks": 390,
+        "impressions": 11433,
+        "position": 14.5
       },
       {
         "page": "/marble-flooring-in-malaysia-pros-cons-care-tips/",
-        "clicks": 57,
-        "impressions": 6861,
-        "position": 6.3
+        "clicks": 67,
+        "impressions": 7267,
+        "position": 6.2
       },
       {
         "page": "/collection/",
         "clicks": 28,
-        "impressions": 1745,
+        "impressions": 1763,
         "position": 8.0
       },
       {
         "page": "/marble-dining-tables-in-malaysia-luxury-meets-function/",
         "clicks": 28,
-        "impressions": 5427,
-        "position": 13.4
+        "impressions": 5515,
+        "position": 13.7
       },
       {
         "page": "/naturalstonesmalaysia/",
         "clicks": 16,
-        "impressions": 1484,
-        "position": 11.3
+        "impressions": 1562,
+        "position": 11.2
       },
       {
         "page": "/marble-feature-walls-in-malaysia-design-benefits-and-care-tips/",
         "clicks": 15,
-        "impressions": 1578,
-        "position": 11.5
+        "impressions": 1664,
+        "position": 11.7
       },
       {
         "page": "/our-story-w/",
         "clicks": 15,
-        "impressions": 544,
-        "position": 15.7
+        "impressions": 586,
+        "position": 15.5
+      },
+      {
+        "page": "/why-quartzite-is-gaining-popularity-in-malaysia/",
+        "clicks": 13,
+        "impressions": 1316,
+        "position": 5.6
       },
       {
         "page": "/what-is-onyx-what-you-need-to-know-before-using-it-in-malaysia/",
         "clicks": 11,
-        "impressions": 4273,
-        "position": 7.7
-      },
-      {
-        "page": "/why-quartzite-is-gaining-popularity-in-malaysia/",
-        "clicks": 11,
-        "impressions": 1332,
-        "position": 5.5
+        "impressions": 4520,
+        "position": 7.5
       },
       {
         "page": "/marble/",
         "clicks": 8,
-        "impressions": 1451,
-        "position": 5.3
+        "impressions": 1536,
+        "position": 6.0
       }
     ],
     "countries": [
       {
         "country": "MYS",
-        "clicks": 625
+        "clicks": 614
       },
       {
         "country": "IND",
@@ -236,151 +236,151 @@
       },
       {
         "country": "SGP",
-        "clicks": 5
+        "clicks": 6
       },
       {
         "country": "AUS",
-        "clicks": 4
+        "clicks": 5
       }
     ],
     "devices": [
       {
         "device": "DESKTOP",
-        "clicks": 393,
-        "impressions": 31659
+        "clicks": 403,
+        "impressions": 33139
       },
       {
         "device": "MOBILE",
-        "clicks": 282,
-        "impressions": 21446
+        "clicks": 276,
+        "impressions": 22633
       },
       {
         "device": "TABLET",
         "clicks": 3,
-        "impressions": 431
+        "impressions": 436
       }
     ]
   },
   "ga4": {
-    "total_sessions": 10012,
+    "total_sessions": 9976,
     "channels": [
       {
         "channel": "Paid Search",
-        "sessions": 5547,
-        "users": 4655,
+        "sessions": 5555,
+        "users": 4681,
         "bounce": 29.7,
-        "duration": 141
+        "duration": 142
       },
       {
         "channel": "Organic Search",
-        "sessions": 2326,
-        "users": 1126,
-        "bounce": 53.2,
-        "duration": 255
+        "sessions": 2262,
+        "users": 1104,
+        "bounce": 52.9,
+        "duration": 253
       },
       {
         "channel": "Direct",
-        "sessions": 1529,
-        "users": 1162,
-        "bounce": 74.4,
-        "duration": 60
+        "sessions": 1561,
+        "users": 1194,
+        "bounce": 75.2,
+        "duration": 59
       },
       {
         "channel": "Organic Social",
-        "sessions": 358,
-        "users": 286,
-        "bounce": 36.0,
-        "duration": 156
+        "sessions": 340,
+        "users": 269,
+        "bounce": 35.0,
+        "duration": 155
       },
       {
         "channel": "AI Assistant",
-        "sessions": 88,
-        "users": 81,
-        "bounce": 73.9,
-        "duration": 73
+        "sessions": 91,
+        "users": 84,
+        "bounce": 71.4,
+        "duration": 72
+      },
+      {
+        "channel": "Referral",
+        "sessions": 56,
+        "users": 35,
+        "bounce": 57.1,
+        "duration": 81
       },
       {
         "channel": "Unassigned",
         "sessions": 56,
-        "users": 48,
+        "users": 46,
         "bounce": 100.0,
-        "duration": 210
+        "duration": 186
       },
       {
         "channel": "Cross-network",
-        "sessions": 54,
-        "users": 54,
-        "bounce": 11.1,
-        "duration": 260
-      },
-      {
-        "channel": "Referral",
-        "sessions": 54,
-        "users": 32,
-        "bounce": 61.1,
-        "duration": 93
+        "sessions": 55,
+        "users": 55,
+        "bounce": 10.9,
+        "duration": 254
       }
     ],
     "top_pages": [
       {
         "page": "/",
-        "sessions": 5447,
-        "bounce": 30.5,
+        "sessions": 5308,
+        "bounce": 31.2,
         "duration": 74
       },
       {
         "page": "/collection/",
-        "sessions": 1730,
-        "bounce": 9.7,
-        "duration": 55
+        "sessions": 1698,
+        "bounce": 9.8,
+        "duration": 54
       },
       {
         "page": "/marble/",
-        "sessions": 1509,
-        "bounce": 25.8,
-        "duration": 239
+        "sessions": 1503,
+        "bounce": 25.7,
+        "duration": 235
       },
       {
         "page": "/quartzite/",
-        "sessions": 1018,
-        "bounce": 23.2,
+        "sessions": 994,
+        "bounce": 23.3,
         "duration": 101
       },
       {
         "page": "/granite/",
-        "sessions": 816,
-        "bounce": 20.0,
-        "duration": 75
+        "sessions": 802,
+        "bounce": 19.3,
+        "duration": 79
       },
       {
         "page": "/kitchen/",
-        "sessions": 782,
-        "bounce": 19.8,
-        "duration": 74
+        "sessions": 772,
+        "bounce": 19.7,
+        "duration": 85
       },
       {
         "page": "/gallery/",
-        "sessions": 691,
-        "bounce": 16.5,
-        "duration": 67
+        "sessions": 686,
+        "bounce": 17.1,
+        "duration": 71
       },
       {
         "page": "/travertine/",
-        "sessions": 591,
-        "bounce": 27.6,
-        "duration": 60
+        "sessions": 595,
+        "bounce": 26.9,
+        "duration": 57
       },
       {
         "page": "/furniture/",
-        "sessions": 576,
-        "bounce": 20.7,
-        "duration": 101
+        "sessions": 574,
+        "bounce": 20.2,
+        "duration": 98
       },
       {
         "page": "/contact-us/",
-        "sessions": 548,
-        "bounce": 13.1,
-        "duration": 77
+        "sessions": 529,
+        "bounce": 12.5,
+        "duration": 86
       }
     ]
   },
