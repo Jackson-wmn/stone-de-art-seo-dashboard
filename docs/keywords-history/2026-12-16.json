@@ -1,0 +1,437 @@
+{
+  "updated_at": "2026-12-16T11:41:25.424891Z",
+  "date_from": "2026-12-09",
+  "date_to": "2026-12-16",
+  "total_keywords": 118,
+  "avg_position": 12.9,
+  "top10_count": 69,
+  "movers_up": [
+    {
+      "keyword": "granite marble",
+      "position": 4,
+      "position_7d_ago": 53,
+      "delta": 49,
+      "volume": 70,
+      "landing_page": "https://stonedeart.com.my/marble-vs-granite-which-one-is-better-for-your-kitchen/"
+    },
+    {
+      "keyword": "natural stone tiles",
+      "position": 23,
+      "position_7d_ago": 53,
+      "delta": 30,
+      "volume": 140,
+      "landing_page": "https://stonedeart.com.my/naturalstonesmalaysia/"
+    },
+    {
+      "keyword": "stone company near me",
+      "position": 23,
+      "position_7d_ago": 51,
+      "delta": 28,
+      "volume": 10,
+      "landing_page": "https://stonedeart.com.my/"
+    },
+    {
+      "keyword": "sintered stone",
+      "position": 11,
+      "position_7d_ago": 34,
+      "delta": 23,
+      "volume": 4400,
+      "landing_page": "https://stonedeart.com.my/the-material-behind-the-sintered-stone/"
+    },
+    {
+      "keyword": "marble bathroom floor",
+      "position": 10,
+      "position_7d_ago": 30,
+      "delta": 20,
+      "volume": 10,
+      "landing_page": "https://stonedeart.com.my/marble-bathroom-design-ideas-luxury-in-every-details/"
+    },
+    {
+      "keyword": "marble near me",
+      "position": 5,
+      "position_7d_ago": 24,
+      "delta": 19,
+      "volume": 110,
+      "landing_page": "https://stonedeart.com.my/"
+    },
+    {
+      "keyword": "granite and marble",
+      "position": 5,
+      "position_7d_ago": 21,
+      "delta": 16,
+      "volume": 50,
+      "landing_page": "https://stonedeart.com.my/marble-vs-granite-which-one-is-better-for-your-kitchen/"
+    },
+    {
+      "keyword": "natural stone supplier",
+      "position": 4,
+      "position_7d_ago": 16,
+      "delta": 12,
+      "volume": 20,
+      "landing_page": "https://stonedeart.com.my/"
+    }
+  ],
+  "movers_down": [
+    {
+      "keyword": "granite shop near me",
+      "position": 42,
+      "position_7d_ago": 14,
+      "delta": -28,
+      "volume": 30,
+      "landing_page": "https://stonedeart.com.my/"
+    },
+    {
+      "keyword": "natural stone countertop",
+      "position": 32,
+      "position_7d_ago": 11,
+      "delta": -21,
+      "volume": 10,
+      "landing_page": "https://stonedeart.com.my/kitchen/"
+    },
+    {
+      "keyword": "granite stores near me",
+      "position": 29,
+      "position_7d_ago": 9,
+      "delta": -20,
+      "volume": 30,
+      "landing_page": "https://stonedeart.com.my/granite-countertops-malaysia-are-they-still-worth？/"
+    },
+    {
+      "keyword": "countertops",
+      "position": 30,
+      "position_7d_ago": 13,
+      "delta": -17,
+      "volume": 1300,
+      "landing_page": "https://stonedeart.com.my/granite-countertops-malaysia-are-they-still-worth？/"
+    },
+    {
+      "keyword": "stone",
+      "position": 24,
+      "position_7d_ago": 7,
+      "delta": -17,
+      "volume": 4400,
+      "landing_page": "https://stonedeart.com.my/"
+    },
+    {
+      "keyword": "marble price malaysia",
+      "position": 77,
+      "position_7d_ago": 62,
+      "delta": -15,
+      "volume": 70,
+      "landing_page": "https://stonedeart.com.my/"
+    },
+    {
+      "keyword": "marble dining table supplier",
+      "position": 30,
+      "position_7d_ago": 19,
+      "delta": -11,
+      "volume": 10,
+      "landing_page": "https://stonedeart.com.my/marble-dining-tables-in-malaysia-luxury-meets-function/"
+    },
+    {
+      "keyword": "stone table",
+      "position": 19,
+      "position_7d_ago": 9,
+      "delta": -10,
+      "volume": 110,
+      "landing_page": "https://stonedeart.com.my/living-with-a-marble-table-in-malaysia-beauty/"
+    }
+  ],
+  "opportunities": [
+    {
+      "keyword": "stone",
+      "position": 24,
+      "position_7d_ago": 7,
+      "delta": -17,
+      "volume": 4400,
+      "landing_page": "https://stonedeart.com.my/"
+    },
+    {
+      "keyword": "sintered stone",
+      "position": 11,
+      "position_7d_ago": 34,
+      "delta": 23,
+      "volume": 4400,
+      "landing_page": "https://stonedeart.com.my/the-material-behind-the-sintered-stone/"
+    },
+    {
+      "keyword": "countertops",
+      "position": 30,
+      "position_7d_ago": 13,
+      "delta": -17,
+      "volume": 1300,
+      "landing_page": "https://stonedeart.com.my/granite-countertops-malaysia-are-they-still-worth？/"
+    },
+    {
+      "keyword": "marble table top",
+      "position": 21,
+      "position_7d_ago": 15,
+      "delta": -6,
+      "volume": 480,
+      "landing_page": "https://stonedeart.com.my/choosing-the-perfect-marble-table-top-for-your-space/"
+    },
+    {
+      "keyword": "malaysia marble dining table",
+      "position": 16,
+      "position_7d_ago": 21,
+      "delta": 5,
+      "volume": 320,
+      "landing_page": "https://stonedeart.com.my/marble-dining-tables-in-malaysia-luxury-meets-function/"
+    },
+    {
+      "keyword": "stone floors",
+      "position": 22,
+      "position_7d_ago": 24,
+      "delta": 2,
+      "volume": 320,
+      "landing_page": "https://stonedeart.com.my/best-stone-for-floors-that-need-to-lash/"
+    },
+    {
+      "keyword": "stone for floor",
+      "position": 14,
+      "position_7d_ago": 25,
+      "delta": 11,
+      "volume": 320,
+      "landing_page": "https://stonedeart.com.my/best-stone-for-floors-that-need-to-lash/"
+    },
+    {
+      "keyword": "nature stone",
+      "position": 26,
+      "position_7d_ago": 35,
+      "delta": 9,
+      "volume": 320,
+      "landing_page": "https://stonedeart.com.my/the-ultimate-luxury-stone-guide-in-malaysia-2025/"
+    }
+  ],
+  "selected": {
+    "total": 28,
+    "top10_count": 21,
+    "avg_position": 9.3,
+    "keywords": [
+      {
+        "keyword": "quartzite",
+        "position": 2,
+        "position_7d_ago": 2,
+        "delta": 0,
+        "volume": 390,
+        "landing_page": "https://stonedeart.com.my/why-quartzite-is-gaining-popularity-in-malaysia/"
+      },
+      {
+        "keyword": "marble flooring malaysia",
+        "position": 3,
+        "position_7d_ago": 3,
+        "delta": 0,
+        "volume": 70,
+        "landing_page": "https://stonedeart.com.my/marble-flooring-in-malaysia-pros-cons-care-tips/"
+      },
+      {
+        "keyword": "granite countertops",
+        "position": 3,
+        "position_7d_ago": 2,
+        "delta": -1,
+        "volume": 140,
+        "landing_page": "https://stonedeart.com.my/granite-countertops-malaysia-are-they-still-worth？/"
+      },
+      {
+        "keyword": "granite table top",
+        "position": 3,
+        "position_7d_ago": 4,
+        "delta": 1,
+        "volume": 320,
+        "landing_page": "https://stonedeart.com.my/granite-countertops-that-balance-durability-and-design/"
+      },
+      {
+        "keyword": "marble flooring",
+        "position": 3,
+        "position_7d_ago": 5,
+        "delta": 2,
+        "volume": 40,
+        "landing_page": "https://stonedeart.com.my/marble-flooring-in-malaysia-pros-cons-care-tips/"
+      },
+      {
+        "keyword": "marble featured wall",
+        "position": 3,
+        "position_7d_ago": 2,
+        "delta": -1,
+        "volume": 0,
+        "landing_page": "https://stonedeart.com.my/marble-feature-walls-in-malaysia-design-benefits-and-care-tips/"
+      },
+      {
+        "keyword": "marble stone",
+        "position": 4,
+        "position_7d_ago": 15,
+        "delta": 11,
+        "volume": 590,
+        "landing_page": "https://stonedeart.com.my/"
+      },
+      {
+        "keyword": "marble bathroom",
+        "position": 4,
+        "position_7d_ago": 12,
+        "delta": 8,
+        "volume": 50,
+        "landing_page": "https://stonedeart.com.my/marble-bathroom-design-ideas-luxury-in-every-details/"
+      },
+      {
+        "keyword": "marble near me",
+        "position": 5,
+        "position_7d_ago": 24,
+        "delta": 19,
+        "volume": 110,
+        "landing_page": "https://stonedeart.com.my/"
+      },
+      {
+        "keyword": "granite kitchen top",
+        "position": 5,
+        "position_7d_ago": 5,
+        "delta": 0,
+        "volume": 110,
+        "landing_page": "https://stonedeart.com.my/granite-countertops-that-balance-durability-and-design/"
+      },
+      {
+        "keyword": "table granite",
+        "position": 5,
+        "position_7d_ago": 6,
+        "delta": 1,
+        "volume": 210,
+        "landing_page": "https://stonedeart.com.my/granite-countertops-that-balance-durability-and-design/"
+      },
+      {
+        "keyword": "marble walls",
+        "position": 6,
+        "position_7d_ago": 3,
+        "delta": -3,
+        "volume": 320,
+        "landing_page": "https://stonedeart.com.my/marble-feature-walls-in-malaysia-design-benefits-and-care-tips/"
+      },
+      {
+        "keyword": "Granite Top",
+        "position": 7,
+        "position_7d_ago": 4,
+        "delta": -3,
+        "volume": 70,
+        "landing_page": "https://stonedeart.com.my/granite-countertops-that-balance-durability-and-design/"
+      },
+      {
+        "keyword": "malaysian tables",
+        "position": 8,
+        "position_7d_ago": 8,
+        "delta": 0,
+        "volume": 480,
+        "landing_page": "https://stonedeart.com.my/marble-dining-tables-in-malaysia-luxury-meets-function/"
+      },
+      {
+        "keyword": "granite flooring",
+        "position": 8,
+        "position_7d_ago": 5,
+        "delta": -3,
+        "volume": 260,
+        "landing_page": "https://stonedeart.com.my/why-granite-flooring-adds-weight-and-warmth-to-modern-interiors/"
+      },
+      {
+        "keyword": "marble toilet",
+        "position": 8,
+        "position_7d_ago": 7,
+        "delta": -1,
+        "volume": 70,
+        "landing_page": "https://stonedeart.com.my/marble-bathroom-design-ideas-luxury-in-every-details/"
+      },
+      {
+        "keyword": "stone suppliers near me",
+        "position": 9,
+        "position_7d_ago": 1,
+        "delta": -8,
+        "volume": 70,
+        "landing_page": "https://stonedeart.com.my/how-to-choose-the-right-one-in-malaysia/"
+      },
+      {
+        "keyword": "marble dining table malaysia",
+        "position": 9,
+        "position_7d_ago": 18,
+        "delta": 9,
+        "volume": 320,
+        "landing_page": "https://stonedeart.com.my/marble-dining-tables-in-malaysia-luxury-meets-function/"
+      },
+      {
+        "keyword": "granite malaysia",
+        "position": 10,
+        "position_7d_ago": 9,
+        "delta": -1,
+        "volume": 140,
+        "landing_page": "https://stonedeart.com.my/granite-countertops-malaysia-are-they-still-worth？/"
+      },
+      {
+        "keyword": "natural stone",
+        "position": 10,
+        "position_7d_ago": 14,
+        "delta": 4,
+        "volume": 320,
+        "landing_page": "https://stonedeart.com.my/the-ultimate-luxury-stone-guide-in-malaysia-2025/"
+      },
+      {
+        "keyword": "marble dining table",
+        "position": 10,
+        "position_7d_ago": 15,
+        "delta": 5,
+        "volume": 1000,
+        "landing_page": "https://stonedeart.com.my/marble-dining-tables-in-malaysia-luxury-meets-function/"
+      },
+      {
+        "keyword": "marble countertops",
+        "position": 11,
+        "position_7d_ago": 12,
+        "delta": 1,
+        "volume": 110,
+        "landing_page": "https://stonedeart.com.my/marble-malaysia-the-icon-of-luxury-interiors/"
+      },
+      {
+        "keyword": "travertine stone",
+        "position": 12,
+        "position_7d_ago": 12,
+        "delta": 0,
+        "volume": 170,
+        "landing_page": "https://stonedeart.com.my/travertine-in-malaysia-the-designers-secret-for-timeless-interiors-2/"
+      },
+      {
+        "keyword": "marble design",
+        "position": 14,
+        "position_7d_ago": 7,
+        "delta": -7,
+        "volume": 210,
+        "landing_page": "https://stonedeart.com.my/marble-feature-walls-in-malaysia-design-benefits-and-care-tips/"
+      },
+      {
+        "keyword": "marble table top",
+        "position": 21,
+        "position_7d_ago": 15,
+        "delta": -6,
+        "volume": 480,
+        "landing_page": "https://stonedeart.com.my/choosing-the-perfect-marble-table-top-for-your-space/"
+      },
+      {
+        "keyword": "natural stone tiles",
+        "position": 23,
+        "position_7d_ago": 53,
+        "delta": 30,
+        "volume": 140,
+        "landing_page": "https://stonedeart.com.my/naturalstonesmalaysia/"
+      },
+      {
+        "keyword": "marble supplier",
+        "position": 24,
+        "position_7d_ago": 27,
+        "delta": 3,
+        "volume": 110,
+        "landing_page": "https://stonedeart.com.my/"
+      },
+      {
+        "keyword": "stone flooring",
+        "position": 31,
+        "position_7d_ago": 25,
+        "delta": -6,
+        "volume": 320,
+        "landing_page": "https://stonedeart.com.my/best-stone-for-floors-that-need-to-lash/"
+      }
+    ]
+  }
+}
